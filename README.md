@@ -10,8 +10,6 @@ Hackathon santé numérique - 13-14 novembre 2025
 
 <img src="presentation/Hackathon%20Sante%20numerique.jpg" alt="Group Photo" width="400">
 
-## 📁 Structure du projet
-
 ## 👥 Membres de l'équipe
 
 - Julie-Anne Jardret
@@ -265,7 +263,6 @@ Les agents intermédiaires (Red Flag, Coaching, Clinical Interview, De-escalatio
 
 ## 📚 Documentation Détaillée
 
-- **Présentation finale** : `presentation/TEAM-3-PRESENTATION.pdf`
 - **Structure du pitch** : `presentation/Structure_Pitch.md`
 - **Détails d'entraînement des modèles** : `documentation/10_Entrainement_Modeles_Agents.md`
-- **Modèles CANPATH** : 5 notebooks de régression logistique dans `analyse_rayyan/`
+- **Modèles CANPATH** : graphiques des régressions logistiques dans `analyse_rayyan/`
